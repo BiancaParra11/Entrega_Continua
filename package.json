@@ -1,0 +1,9 @@
+{
+    "name": "hola-mundo-js",
+    "version": "1.0.0",
+    "description": "Primera aplicación web con JavaScript y Docker",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    }
+}
